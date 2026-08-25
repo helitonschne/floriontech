@@ -1,0 +1,49 @@
+<main>
+    {{!-- Formulário --}}
+    {{!-- container é a área útil do elemento --}}
+    <div class="container"> 
+        <div class="row">
+            <div class="col-6 offset-3">
+
+                {{!-- Mensagens --}}
+                {{>mensagens}}             
+                
+                <form action="/cadastrar" method="post" enctype="multipart/form-data">
+                    <input type="number" name="valor" class="form-control" placeholder="Valor de Amônia"> 
+                    <input type="date" name="data_registro" class="form-control" placeholder="Data do registro"> 
+                    <input type="time" name="hora_registro" class="form-control" placeholder="Hora do registro"> 
+                    
+                    {{!-- <input type="number" name="valor" class="form-control" placeholder="Valor do produto"> 
+                    <input type="file"   name="imagem" class="form-control" > 
+                     --}}
+                    <input type="submit" class="btn-primary" value="Cadastrar"> 
+                    
+                </form>
+            </div>
+        </div>
+    </div>
+
+{{!-- listagem de produtos --}}
+    <div class="container">
+        <div class="row">
+            {{#each amonia}}
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card">
+                        <div class="legenda">
+                            <p>Valor</p>
+                            <p>Data</p>
+                            <p>Hora</p>
+                        </div>
+                        <div class="textos">
+                            <p>{{valor}}</p>
+                            <p>{{formatDateBR data_registro}}</p>
+                            <p>{{formatHoraBR hora_registro}}</p>
+                        </div>
+                        <a href="/formAlterar/{{id}}" class="btn btn-warning">Alterar</a>
+                        <a href="/remover/{{id}}" class="btn btn-danger">Remover</a>
+                    </div>
+                </div>
+            {{/each}}
+        </div>        
+    </div>
+</main>

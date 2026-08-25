@@ -1,0 +1,25 @@
+{
+  "name": "projetos-nodejs",
+  "version": "1.0.0",
+  "description": "Projeto NodeJS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "express-handlebars",
+    "bootstraps",
+    "mysql"
+  ],
+  "author": "Héliton dos Reis Schnekemberg",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "express-handlebars": "^9.0.1",
+    "mysql2": "^3.22.4",
+    "nodemon": "^3.1.14"
+  }
+}

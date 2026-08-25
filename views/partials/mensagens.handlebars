@@ -1,0 +1,23 @@
+{{#condicionalIgualdade situacao "okCadastro"}}
+<div class="alert alert-success">Nível de amônia cadastrado com sucesso!</div>
+{{/condicionalIgualdade}}
+
+{{#condicionalIgualdade situacao "okAlterar"}}
+<div class="alert alert-success">Amônia alterado com sucesso!</div>
+{{/condicionalIgualdade}}
+
+{{#condicionalIgualdade situacao "okRemover"}}
+<div class="alert alert-success">Valor de Amônia removido com sucesso!</div>
+{{/condicionalIgualdade}}
+
+{{#condicionalIgualdade situacao "falhaCadastro"}}
+<div class="alert alert-danger">Falha ao cadastrar o amônia. Tente novamente.</div>
+{{/condicionalIgualdade}}
+
+{{#condicionalIgualdade situacao "falhaAlterar"}}
+<div class="alert alert-danger">Falha ao alterar o amônia. Tente novamente.</div>
+{{/condicionalIgualdade}}
+
+{{#condicionalIgualdade situacao "falhaRemover"}}
+<div class="alert alert-danger">Falha ao remover o amônia. Tente novamente.</div>
+{{/condicionalIgualdade}}   

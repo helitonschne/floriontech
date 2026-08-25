@@ -1,0 +1,24 @@
+<main>
+    {{!-- Formulário --}}
+    {{!-- container é a área útil do elemento --}}
+    <div class="container"> 
+        <div class="row">
+            <div class="col-6 offset-3">
+                <form action="/alterar" method="post" enctype="multipart/form-data">
+
+                    <input type="hidden" name="id" value="{{amonia.id}}">
+                    <input type="number" name="valor" class="form-control" placeholder="Valor de Amônia"> 
+                    <input type="date" name="data_registro" class="form-control" placeholder="Data do registro"> 
+                    <input type="time" name="hora_registro" class="form-control" placeholder="Hora do registro"> 
+                    
+                    {{!-- <input type="number" name="valor" class="form-control" placeholder="Valor do produto"> 
+                    <input type="file"   name="imagem" class="form-control" > 
+                     --}}
+                    <input type="submit" class="btn-primary" value="Alterar"> 
+                    <a href="/" class="btn btn-secondary">Cancelar</a>
+                    
+                </form>
+            </div>
+        </div>
+    </div>
+</main>
